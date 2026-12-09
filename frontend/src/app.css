@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #17365d;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+/* Dashboard */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.stat-card h3 {
+    margin: 0 0 12px;
+    font-size: 18px;
+}
+
+.stat-card h2 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.total {
+    border-top: 5px solid #2563eb;
+    color: #2563eb;
+}
+
+.available-card {
+    border-top: 5px solid #16a34a;
+    color: #16a34a;
+}
+
+.issued-card {
+    border-top: 5px solid #dc2626;
+    color: #dc2626;
+}
+
+/* Book Entry Form */
+
+form {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #2563eb15;
+}
+
+input:disabled {
+    background: #e2e8f0;
+    cursor: not-allowed;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    background: #17365d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.reset-btn {
+    background: #64748b;
+}
+
+/* Search Box */
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #cbd5e1;
+}
+
+.search-box button {
+    flex: none;
+    padding: 12px 25px;
+}
+
+/* Book Records Table */
+
+.table-heading {
+    margin-top: 35px;
+}
+
+.table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #17365d;
+    color: white;
+}
+
+td {
+    color: #333;
+}
+
+tbody tr:hover {
+    background: #f1f5f9;
+}
+
+.empty {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+/* Availability Status */
+
+.available {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.issued {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+/* Edit and Delete Buttons */
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn {
+    background: #2563eb;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+.delete-btn {
+    background: #dc2626;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        margin: 10px auto;
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .stat-card h2 {
+        font-size: 28px;
+    }
+
+    .search-box button {
+        padding: 12px 15px;
+    }
+}
